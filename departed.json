@@ -3,7 +3,7 @@
  "version": 1,
  "corpus": "latin-iii",
  "ceiling": 100,
- "on_list": 104,
+ "on_list": 106,
  "trials": [
   {
    "trial": 7,
