@@ -3,7 +3,7 @@
  "version": 1,
  "corpus": "latin-iii",
  "ceiling": 100,
- "on_list": 106,
+ "on_list": 100,
  "trials": [
   {
    "trial": 7,
@@ -76,6 +76,36 @@
      "back": null
     },
     {
+     "headword": "creō, creāre, creāvī, creātum",
+     "latin": "creō, creāre, creāvī, creātum",
+     "english": "to create ‖ also: to elect (of magistrates)",
+     "back": null
+    },
+    {
+     "headword": "cūrō, cūrāre, cūrāvī, cūrātum",
+     "latin": "cūrō, cūrāre, cūrāvī, cūrātum",
+     "english": "to take care of",
+     "back": null
+    },
+    {
+     "headword": "dīves, {(gen.)} dīvitis",
+     "latin": "dīves, (gen.) dīvitis",
+     "english": "rich",
+     "back": null
+    },
+    {
+     "headword": "exercitus, exercitūs, {m.}",
+     "latin": "exercitus, exercitūs, m.",
+     "english": "army",
+     "back": null
+    },
+    {
+     "headword": "imperium, imperiī, {n.}",
+     "latin": "imperium, imperiī, n.",
+     "english": "command, supreme power ‖ also: empire (of the Roman state, Rōmānum)",
+     "back": null
+    },
+    {
      "headword": "miser, misera, miserum",
      "latin": "miser, misera, miserum",
      "english": "wretched",
@@ -97,6 +127,12 @@
      "headword": "neque",
      "latin": "neque",
      "english": "and...not ‖ (neque ... neque) neither ... nor",
+     "back": null
+    },
+    {
+     "headword": "nōbilis, nōbile",
+     "latin": "nōbilis, nōbile",
+     "english": "noble",
      "back": null
     },
     {
