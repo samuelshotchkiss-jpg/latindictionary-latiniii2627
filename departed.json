@@ -3,7 +3,7 @@
  "version": 1,
  "corpus": "latin-iii",
  "ceiling": 100,
- "on_list": 100,
+ "on_list": 104,
  "trials": [
   {
    "trial": 7,
@@ -55,6 +55,96 @@
      "headword": "mīles, mīlitis, {m.}",
      "latin": "mīles, mīlitis, m.",
      "english": "soldier",
+     "back": null
+    }
+   ]
+  },
+  {
+   "trial": 8,
+   "title": "Cornelia fr. 1.1–6; Cornelia fr. 2.1–21",
+   "words": [
+    {
+     "headword": "ager, agrī, {m.}",
+     "latin": "ager, agrī, m.",
+     "english": "field",
+     "back": null
+    },
+    {
+     "headword": "cōnsul, cōnsulis, {m.}",
+     "latin": "cōnsul, cōnsulis, m.",
+     "english": "consul (one of the two chief officials of Rome, elected for one year)",
+     "back": null
+    },
+    {
+     "headword": "miser, misera, miserum",
+     "latin": "miser, misera, miserum",
+     "english": "wretched",
+     "back": null
+    },
+    {
+     "headword": "mittō, mittere, mīsī, missum",
+     "latin": "mittō, mittere, mīsī, missum",
+     "english": "to send",
+     "back": null
+    },
+    {
+     "headword": "mors, mortis, {f.}",
+     "latin": "mors, mortis, f.",
+     "english": "death",
+     "back": null
+    },
+    {
+     "headword": "neque",
+     "latin": "neque",
+     "english": "and...not ‖ (neque ... neque) neither ... nor",
+     "back": null
+    },
+    {
+     "headword": "nūllus, nūlla, nūllum",
+     "latin": "nūllus, nūlla, nūllum",
+     "english": "no ‖ also: no one",
+     "back": null
+    },
+    {
+     "headword": "prīmus, prīma, prīmum",
+     "latin": "prīmus, prīma, prīmum",
+     "english": "first ‖ cum prīmum \"when first\" → \"as soon as\"",
+     "back": null
+    },
+    {
+     "headword": "relinquō, relinquere, relīquī, relictum",
+     "latin": "relinquō, relinquere, relīquī, relictum",
+     "english": "to leave",
+     "back": null
+    },
+    {
+     "headword": "simul",
+     "latin": "simul",
+     "english": "at same time",
+     "back": null
+    },
+    {
+     "headword": "tamen",
+     "latin": "tamen",
+     "english": "nevertheless, however",
+     "back": null
+    },
+    {
+     "headword": "timeō, timēre, timuī",
+     "latin": "timeō, timēre, timuī",
+     "english": "to fear",
+     "back": null
+    },
+    {
+     "headword": "ūnus, ūna, ūnum",
+     "latin": "ūnus, ūna, ūnum",
+     "english": "one",
+     "back": null
+    },
+    {
+     "headword": "vērus, vēra, vērum {(adv. vērō)}",
+     "latin": "vērus, vēra, vērum (adv. vērō)",
+     "english": "true ‖ (adverb, vērō) however",
      "back": null
     }
    ]
